@@ -1,10 +1,10 @@
-bd_geoexpedition.sql
-base/conectar.php
-plantillas/catalogos_base.php
-plantillas/apertura.php
-plantillas/cierre.php
-index.php
-rutas.php
-inscripcion.php
-gestion/panel.php
-gestion/borrar.php
+- bd_geoexpedition.sql
+- base/conectar.php
+- plantillas/catalogos_base.php
+- plantillas/apertura.php
+- plantillas/cierre.php
+- index.php
+- rutas.php
+- inscripcion.php
+- gestion/panel.php
+- gestion/borrar.php
