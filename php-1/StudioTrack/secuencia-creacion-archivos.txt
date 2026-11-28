@@ -1,0 +1,12 @@
+- db_studiotrack.sql
+- config/conexion.php
+- includes/datos_estaticos.php
+- includes/header.php
+- includes/footer.php
+- index.php
+- catalogo.php
+- cotizar.php
+- admin/index.php
+- admin/crear.php
+- admin/editar.php
+- admin/eliminar.php
